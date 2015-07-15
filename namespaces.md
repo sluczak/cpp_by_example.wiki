@@ -1,4 +1,4 @@
-#### Return to the previous lesson [assignments](assignments)
+#### Return to the previous lesson [operators](operators)
 
 ## Namespaces
 ___
