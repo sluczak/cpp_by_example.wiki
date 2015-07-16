@@ -86,7 +86,7 @@ Here are listed all the relation operators available:
 
 While operators above doesn't work with logical bool variables, operators below can be used for both: numerical and boolean values.
 
-```a == b``` - if ```a``` value is **lower than** ```b```, then return true. Else return false
+```a == b``` - if ```a``` value is **not equal** to ```b```, then return true. Else return false
 
 ```a != b``` - if ```a``` value is **not equal** to ```b```, then return true. Else return false
 
